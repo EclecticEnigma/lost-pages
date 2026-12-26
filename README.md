@@ -1,6 +1,6 @@
 # The Lost Pages
 
-Find the lost pages of a family journal in the ages of Guam. A review game for 6th grade ELA, or any subject.
+Walk through seven ages of Guam and put a family's carved storyboard back together. A review game for 6th grade ELA, or any subject.
 
 Play: https://eclecticenigma.github.io/lost-pages/
 

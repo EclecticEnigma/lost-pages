@@ -2,7 +2,7 @@
   "id": "lost-pages",
   "name": "The Lost Pages",
   "short_name": "Lost Pages",
-  "description": "Find the lost pages of a family journal in the ages of Guam. A review game for 6th grade ELA, or any subject.",
+  "description": "Find the lost pieces of a family storyboard in the ages of Guam. A review game for 6th grade ELA, or any subject.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
